@@ -156,7 +156,3 @@ the issue by writing your commits with the issue number in the message.
 
 Make sure you lint your code by running `npm run lint` and you can build the library by running 
 `npm run build`.
-
-### License
-
-Released under an Apache-2.0 license.
