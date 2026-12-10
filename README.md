@@ -107,7 +107,6 @@
 
 
 
-
 # Webpack Lighthouse Plugin
 
 > :warning: **DEPRECATED**
