@@ -1,6 +1,5 @@
 
 
-
 'use strict';
 const _SIGINT = 'SIGINT';
 const _ERROR_EXIT_CODE = 130;
