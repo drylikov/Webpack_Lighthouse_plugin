@@ -1,0 +1,42 @@
+{
+  "name": "Webpack_Lighthouse_plugin",
+  "version": "1.0.8",
+  "description": "A Lighthouse plugin for Webpack",
+  "main": "src/Webpack_Lighthouse_plugin.js",
+  "scripts": {
+    "demo": "cd test && webpack",
+    "lint": "eslint src/webpack-shell-plugin.js",
+    "clean": "rm -rf test/*.json test/*.html test/*.log"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drylikov/Webpack_ighthouse_plugin.git"
+  },
+  "keywords": [
+    "progressive web apps",
+    "lighthouse",
+    "performance",
+    "auditing",
+    "time to interactive",
+    "tti",
+    "first meaningful paint",
+    "performance metrics",
+    "performance audits"
+  ],
+  "author": "Denis Rylikov",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/drylikov/Webpack_Lighthouse_plugin/issues"
+  },
+  "homepage": "https://github.com/drylikov/Webpack_Lighthouse_plugin#readme",
+  "devDependencies": {
+    "eslint": "^7.27.0",
+    "eslint-config-google": "^0.14.0",
+    "webpack": "^5.38.1",
+    "webpack-cli": "^4.7.0"
+  },
+  "dependencies": {
+    "lighthouse": "^8.0.0",
+    "lighthouse-logger": "^1.2.0"
+  }
+}
